@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.besysoft.talentManager</groupId>
+    <artifactId>TalentManager</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+
+    <modules>
+        <module>TalentManager-ui</module>
+        <module>TalentManager-backend</module>
+        <module>TalentManager-web-services</module>
+    </modules>
+
+    <properties>
+        <skipTests>false</skipTests>
+        <jacoco.version>0.8.3</jacoco.version>
+        <junit.jupiter.version>5.7.1</junit.jupiter.version>
+        <junit.vintage.engine.version>5.7.1</junit.vintage.engine.version>
+        <junit.platform.surefire.provider.version>1.1.0</junit.platform.surefire.provider.version>
+        <java.version>1.8</java.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>2.7.10</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.junit.jupiter</groupId>
+                <artifactId>junit-jupiter-api</artifactId>
+                <version>${junit.jupiter.version}</version>
+                <scope>test</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.junit.platform</groupId>
+                <artifactId>junit-platform-surefire-provider</artifactId>
+                <version>${junit.platform.surefire.provider.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.junit.vintage</groupId>
+                <artifactId>junit-vintage-engine</artifactId>
+                <version>${junit.vintage.engine.version}</version>
+                <exclusions>
+                    <exclusion>
+                        <groupId>org.hamcrest</groupId>
+                        <artifactId>hamcrest-core</artifactId>
+                    </exclusion>
+                </exclusions>
+            </dependency>
+
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+
+        <dependency>
+            <groupId>org.sonarsource.scanner.maven</groupId>
+            <artifactId>sonar-maven-plugin</artifactId>
+            <version>3.6.0.1398</version>
+        </dependency>
+
+    </dependencies>
+
+
+
+    <profiles>
+        <profile>
+            <id>sonar</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+            <properties>
+                <sonar.host.url>
+                    https://sonar.besysoft.com/
+                </sonar.host.url>
+                <sonar.login>097d6279ed6197aec01b9b244285b78057392394</sonar.login>
+            </properties>
+        </profile>
+    </profiles>
+
+    <build>
+
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.jacoco</groupId>
+                    <artifactId>jacoco-maven-plugin</artifactId>
+                    <version>${jacoco.version}</version>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>prepare-agent</goal>
+                            </goals>
+                        </execution>
+                        <execution>
+                            <id>report</id>
+                            <phase>prepare-package</phase>
+                            <goals>
+                                <goal>report</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+
+                <plugin>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>3.7.0</version>
+                    <configuration>
+                        <source>${java.version}</source>
+                        <target>${java.version}</target>
+                    </configuration>
+                </plugin>
+
+                <plugin>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>2.22.2</version>
+                    <configuration>
+                        <includes>
+                            <include>**/*Test.java</include>
+                        </includes>
+                    </configuration>
+                    <executions>
+                        <execution>
+                            <phase>clean</phase>
+                            <goals>
+                                <goal>test</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+
+            </plugins>
+        </pluginManagement>
+
+        <plugins>
+            <plugin>
+                <artifactId>maven-resources-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>copy-resources</id>
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>${basedir}/target/classes/static/</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <!-- Ajustar la ruta segun corresponda al proyecto -->
+                                    <!-- Apunta a donde este la ruta del index.html generado junto con los js de angular -->
+                                    <directory>../TalentManager-ui/dist</directory>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-release-plugin</artifactId>
+                <!--<version>2.5.3</version>-->
+                <configuration>
+                    <!-- esto es para que no me pida uno por uno de los submodulos que nombre/version ponerle cuando hago un release, con
+                         esto toma el versionado que le doy al parent al momento de hacer mvn relaase:prepare -->
+                    <autoVersionSubmodules>true</autoVersionSubmodules>
+
+
+                    <!-- http://tracker.besysoft.com:8100/browse/BINF-39 teamcity esta haciendo mal el checkout de filenames con caracteres especiales. -->
+                    <checkModificationExcludes>
+                        <checkModificationExclude>**/.idea/**</checkModificationExclude>
+                        <checkModificationExclude>**/*.iml</checkModificationExclude>
+                        <checkModificationExclude>**/*.json</checkModificationExclude>
+                        <checkModificationExclude>**/*.log</checkModificationExclude>
+                    </checkModificationExcludes>
+                </configuration>
+            </plugin>
+
+
+        </plugins>
+
+    </build>
+
+    <distributionManagement>
+        <repository>
+            <id>nexus</id>
+            <name>besysoft-releases</name>
+            <url>https://mvnrepo.besysoft.com/nexus/content/repositories/releases</url>
+        </repository>
+        <snapshotRepository>
+            <id>nexus</id>
+            <name>besysoft-snapshots</name>
+            <url>https://mvnrepo.besysoft.com/nexus/content/repositories/snapshots</url>
+        </snapshotRepository>
+    </distributionManagement>
+
+
+    <!--ESto queda a modo ejemplo, reemplazar por la conexion correspondiente a git y descomentar-->
+    <!--<scm>-->
+        <!--<connection>scm:git:https://git.besysoft.com/bsy/ej/proyecto.git</connection>-->
+        <!--<developerConnection>scm:git:https://git.besysoft.com/bsy/ej/proyecto.git</developerConnection>-->
+        <!--<url>https://git.besysoft.com/bsy/ej/proyecto.git</url>-->
+        <!--<tag>HEAD</tag>-->
+    <!--</scm>-->
+
+</project>

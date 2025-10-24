@@ -1,0 +1,13 @@
+{
+  "entity": "",
+  "formTitle": "",
+  "entityPKDefinition": {
+
+  },
+  "formFields": [
+    {"label": "", "field": "", "control": "","required": false , "hidden":false }
+  ],
+  "uniqueFields" : [
+    {"name": "", "fieldType": "java.lang.String"}
+  ]
+}

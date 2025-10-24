@@ -1,0 +1,284 @@
+2025-10-24 09:19:49.858 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2025-10-24 09:19:49.875 [main] INFO  c.b.t.TalentManagerApplication - Starting TalentManagerApplication using Java 1.8.0_291 on DESKTOP-PB5NPLM with PID 5268 (C:\Users\fschiro\BesySoft\Proyectos\TalentManager\TalentManager-web-services\target\classes started by fschiro in C:\Users\fschiro\BesySoft\Proyectos\TalentManager)
+2025-10-24 09:19:49.879 [main] INFO  c.b.t.TalentManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-24 09:19:55.288 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-24 09:19:55.344 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 0 JPA repository interfaces.
+2025-10-24 09:19:57.112 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-10-24 09:19:57.139 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-24 09:19:57.142 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-24 09:19:57.143 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2025-10-24 09:19:57.915 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-24 09:19:57.916 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6787 ms
+2025-10-24 09:19:58.152 [main] INFO  c.b.t.config.DataBaseConfig - getDataSource bean......
+2025-10-24 09:19:58.487 [main] INFO  c.b.besyreferences.helper.JsonLoader - La referencia talentManager-database no esta en el cache. Se actualiza el cache
+2025-10-24 09:19:58.491 [main] INFO  c.b.besyreferences.BesyReferences - La referencia [talentManager-database] fue localizada en el filesystem.
+2025-10-24 09:19:58.612 [main] INFO  c.b.t.config.DataBaseConfig - Connecting to database: jdbc:postgresql://localhost:5432/postgres
+2025-10-24 09:19:58.712 [main] WARN  o.a.tomcat.jdbc.pool.ConnectionPool - initialSize is larger than maxActive, setting initialSize to: 5
+2025-10-24 09:19:58.715 [main] WARN  o.a.tomcat.jdbc.pool.ConnectionPool - minIdle is larger than maxActive, setting minIdle to: 5
+2025-10-24 09:19:58.717 [main] WARN  o.a.tomcat.jdbc.pool.ConnectionPool - maxIdle is larger than maxActive, setting maxIdle to: 5
+2025-10-24 09:20:00.508 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Added existing Filter initializer bean 'webMvcMetricsFilter'; order=-2147483647, resource=class path resource [org/springframework/boot/actuate/autoconfigure/metrics/web/servlet/WebMvcMetricsAutoConfiguration.class]
+2025-10-24 09:20:00.509 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Added existing Servlet initializer bean 'dispatcherServletRegistration'; order=2147483647, resource=class path resource [org/springframework/boot/autoconfigure/web/servlet/DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration.class]
+2025-10-24 09:20:00.513 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Added existing ServletContextInitializer initializer bean 'servletEndpointRegistrar'; order=2147483647, resource=class path resource [org/springframework/boot/actuate/autoconfigure/endpoint/web/ServletEndpointManagementContextConfiguration$WebMvcServletEndpointManagementContextConfiguration.class]
+2025-10-24 09:20:00.540 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Created Filter initializer for bean 'characterEncodingFilter'; order=-2147483648, resource=class path resource [org/springframework/boot/autoconfigure/web/servlet/HttpEncodingAutoConfiguration.class]
+2025-10-24 09:20:00.541 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Created Filter initializer for bean 'formContentFilter'; order=-9900, resource=class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration.class]
+2025-10-24 09:20:00.541 [main] TRACE o.s.b.w.s.ServletContextInitializerBeans - Created Filter initializer for bean 'requestContextFilter'; order=-105, resource=class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter.class]
+2025-10-24 09:20:00.552 [main] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: filterRegistrationBean urls=[/*] order=-2147483647, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2025-10-24 09:20:00.552 [main] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+2025-10-24 09:20:01.416 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-24 09:20:01.445 [main] INFO  c.b.b.h.h.manager.HealthCheckManager - Se registran [0] enpoints a chequear
+2025-10-24 09:20:01.692 [main] INFO  c.b.b.a.c.ApiRestDefaultConfigProvider - Setting default import policy (allow all)....
+2025-10-24 09:20:01.702 [main] INFO  c.b.b.a.c.ApiRestDefaultConfigProvider - Returning default repository configuration....
+2025-10-24 09:20:01.708 [main] INFO  CustomPersistenceProvider - se registraron [3] CustomFormViewPersistence
+2025-10-24 09:20:01.782 [main] INFO  c.b.g.core.ResourceRepository - Generic Resource Repository initialized in [C:\Users\fschiro\BesyResourceRepository]
+2025-10-24 09:20:01.783 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - INIT ENTITIES VIEWS
+2025-10-24 09:20:02.185 [main] WARN  b.c.j.b.BesyEntitiesRepositoryService - No se pudo obtener la vista CustomField. Se asume que no usa CustomFields
+2025-10-24 09:20:02.192 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [*.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\EntitiesViews] as external folder. ShowAll [false]
+2025-10-24 09:20:02.200 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [] as ClassLoader. ShowAll [false]
+2025-10-24 09:20:02.203 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [PARAM\EntitiesViews] as root war. With pattern [*.json]. ShowAll [false]
+2025-10-24 09:20:02.207 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.json] in: [nullPARAM\EntitiesViews] as root war. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.207 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/EntitiesViews/HistoricalStates.viewdef.json] in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.209 [main] INFO  c.b.g.core.loader.FileLoader - Resource [PARAM/EntitiesViews/HistoricalStates.viewdef.json] found in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.210 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - Found view def at [C:\Users\fschiro\BesyResourceRepository\PARAM\EntitiesViews\HistoricalStates.viewdef.json]
+2025-10-24 09:20:02.355 [main] ERROR b.c.j.b.BesyEntitiesRepositoryService - Error processing view file [HistoricalStates.viewdef.json]
+besy.commons.jpa.besyentities.exceptions.NoSuchClassException: No class was found for given class: com.besysoft.trackinggp.com.petersen.backend.entities.HistoricalStateEntity
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.getEntityViewFrom(BesyEntitiesRepositoryService.java:2129)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.createEntityView(BesyEntitiesRepositoryService.java:944)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.initEntitiesViews(BesyEntitiesRepositoryService.java:851)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.<init>(BesyEntitiesRepositoryService.java:158)
+	at com.besysoft.besyentities.apirest.service.BesyEntitiesService.initCustomFieldManager(BesyEntitiesService.java:80)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleElement.invoke(InitDestroyAnnotationBeanPostProcessor.java:389)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:333)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:157)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:440)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1796)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:955)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:920)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:583)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292)
+	at com.besysoft.talentManager.TalentManagerApplication.main(TalentManagerApplication.java:19)
+2025-10-24 09:20:02.356 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/EntitiesViews/Vista3.viewdef.json] in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.358 [main] INFO  c.b.g.core.loader.FileLoader - Resource [PARAM/EntitiesViews/Vista3.viewdef.json] found in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.358 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - Found view def at [C:\Users\fschiro\BesyResourceRepository\PARAM\EntitiesViews\Vista3.viewdef.json]
+2025-10-24 09:20:02.362 [main] ERROR b.c.j.b.BesyEntitiesRepositoryService - Error processing view file [Vista3.viewdef.json]
+besy.commons.jpa.besyentities.exceptions.NoSuchClassException: No class was found for given class: com.besysoft.trackinggp.com.petersen.backend.entities.HistoricalStateEntity
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.getEntityViewFrom(BesyEntitiesRepositoryService.java:2129)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.createEntityView(BesyEntitiesRepositoryService.java:944)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.initEntitiesViews(BesyEntitiesRepositoryService.java:851)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.<init>(BesyEntitiesRepositoryService.java:158)
+	at com.besysoft.besyentities.apirest.service.BesyEntitiesService.initCustomFieldManager(BesyEntitiesService.java:80)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleElement.invoke(InitDestroyAnnotationBeanPostProcessor.java:389)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:333)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:157)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:440)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1796)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:955)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:920)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:583)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292)
+	at com.besysoft.talentManager.TalentManagerApplication.main(TalentManagerApplication.java:19)
+2025-10-24 09:20:02.363 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/EntitiesViews/VistaEstadosProcesos.viewdef.json] in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.365 [main] INFO  c.b.g.core.loader.FileLoader - Resource [PARAM/EntitiesViews/VistaEstadosProcesos.viewdef.json] found in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.366 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - Found view def at [C:\Users\fschiro\BesyResourceRepository\PARAM\EntitiesViews\VistaEstadosProcesos.viewdef.json]
+2025-10-24 09:20:02.528 [main] ERROR b.c.j.b.BesyEntitiesRepositoryService - Error processing view file [VistaEstadosProcesos.viewdef.json]
+besy.commons.jpa.besyentities.exceptions.NoSuchClassException: No class was found for given class: com.besysoft.trackinggp.com.petersen.backend.entities.ProcessStateEntity
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.getEntityViewFrom(BesyEntitiesRepositoryService.java:2129)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.createEntityView(BesyEntitiesRepositoryService.java:944)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.initEntitiesViews(BesyEntitiesRepositoryService.java:851)
+	at besy.commons.jpa.besyentities.BesyEntitiesRepositoryService.<init>(BesyEntitiesRepositoryService.java:158)
+	at com.besysoft.besyentities.apirest.service.BesyEntitiesService.initCustomFieldManager(BesyEntitiesService.java:80)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleElement.invoke(InitDestroyAnnotationBeanPostProcessor.java:389)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:333)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:157)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:440)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1796)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:955)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:920)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:583)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292)
+	at com.besysoft.talentManager.TalentManagerApplication.main(TalentManagerApplication.java:19)
+2025-10-24 09:20:02.528 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - INIT FORM VIEWS
+2025-10-24 09:20:02.529 [main] WARN  b.c.j.b.BesyEntitiesRepositoryService - No se pudo obtener la vista CustomField. Se asume que no usa CustomFields
+2025-10-24 09:20:02.529 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [*.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\FormViews] as external folder. ShowAll [false]
+2025-10-24 09:20:02.529 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\FormViews] as external folder. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.529 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [] as ClassLoader. ShowAll [false]
+2025-10-24 09:20:02.531 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [PARAM\FormViews] as root war. With pattern [*.json]. ShowAll [false]
+2025-10-24 09:20:02.532 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.json] in: [nullPARAM\FormViews] as root war. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.540 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - INIT BESY DICTIONARY
+2025-10-24 09:20:02.541 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/Dictionary/Dictionary.json] in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.543 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/Dictionary/Dictionary.json] in: [PARAM/Dictionary/Dictionary.json] as external folder
+2025-10-24 09:20:02.544 [main] WARN  b.c.j.b.BesyEntitiesRepositoryService - Error while generating BesyDictionary com.besysoft.genericresourcerepository.core.exception.GenericResourceNotFoundException: com.besysoft.genericresourcerepository.core.exception.GenericResourceNotFoundException: The Resource PARAM/Dictionary/Dictionary.json was not found in the path C:\Users\fschiro\BesySoft\Proyectos\TalentManager\PARAM\Dictionary\Dictionary.json
+2025-10-24 09:20:02.545 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - INIT MVC REGISTRY
+2025-10-24 09:20:02.545 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/MvcRegistry/MvcRegistry.json] in: [C:\Users\fschiro\BesyResourceRepository\] as external folder
+2025-10-24 09:20:02.546 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [PARAM/MvcRegistry/MvcRegistry.json] in: [PARAM/MvcRegistry/MvcRegistry.json] as external folder
+2025-10-24 09:20:02.549 [main] WARN  b.c.j.b.BesyEntitiesRepositoryService - MvcRegistry not found. com.besysoft.genericresourcerepository.core.exception.GenericResourceNotFoundException: The Resource PARAM/MvcRegistry/MvcRegistry.json was not found in the path C:\Users\fschiro\BesySoft\Proyectos\TalentManager\PARAM\MvcRegistry\MvcRegistry.json 
+2025-10-24 09:20:02.550 [main] INFO  b.c.j.b.BesyEntitiesRepositoryService - INIT ABM DEFs
+2025-10-24 09:20:02.551 [main] WARN  b.c.j.b.BesyEntitiesRepositoryService - No se pudo obtener la vista CustomField. Se asume que no usa CustomFields
+2025-10-24 09:20:02.552 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [*.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\ABM] as external folder. ShowAll [false]
+2025-10-24 09:20:02.553 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\ABM] as external folder. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.555 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [] as ClassLoader. ShowAll [false]
+2025-10-24 09:20:02.558 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [PARAM\ABM] as root war. With pattern [*.json]. ShowAll [false]
+2025-10-24 09:20:02.558 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.json] in: [nullPARAM\ABM] as root war. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.559 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource [*.maskdef.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\Mask] as external folder. ShowAll [false]
+2025-10-24 09:20:02.559 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.maskdef.json] in: [C:\Users\fschiro\BesyResourceRepository\PARAM\Mask] as external folder. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.559 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [] as ClassLoader. ShowAll [false]
+2025-10-24 09:20:02.560 [main] INFO  c.b.g.core.loader.FileLoader - Searching resource in: [PARAM\Mask] as root war. With pattern [*.maskdef.json]. ShowAll [false]
+2025-10-24 09:20:02.560 [main] WARN  c.b.g.core.loader.FileLoader - Error Searching resource [*.maskdef.json] in: [nullPARAM\Mask] as root war. ShowAll [false] -> message [java.nio.file.NoSuchFileException]
+2025-10-24 09:20:02.629 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-24 09:20:03.535 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-24 09:20:03.750 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.b.b.h.h.r.HealthCheckRest:
+	{GET [/health-check/v1/endpoints]}: getEnpointsList(HttpServletRequest)
+	{POST [/health-check/v1/endpoints/{endpointName}]}: executeEndpoint(String,Map,HttpServletRequest)
+	{POST [/health-check/v1/endpoints/{endpointName}/statistic]}: getEndpointStatistics(String,HttpServletRequest)
+2025-10-24 09:20:03.774 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.b.b.a.r.BesyEntitiesRestController:
+	{GET [/besyEntitiesProvider/checkBesyEntities]}: check()
+	{GET [/besyEntitiesProvider/version]}: getVersion()
+	{GET [/besyEntitiesProvider/viewList]}: getViewList(Boolean,HttpServletRequest)
+	{GET [/besyEntitiesProvider/viewPrompt/{viewName}]}: getViewPrompt(String,HttpServletRequest)
+	{GET [/besyEntitiesProvider/abmList]}: getAbmList()
+	{GET [/besyEntitiesProvider/mask/{viewName}]}: getMasksForView(String)
+	{GET [/besyEntitiesProvider/viewForm/{viewFormName}]}: getViewForm(String)
+	{GET [/besyEntitiesProvider/abmDef/{viewName}]}: getAbmDef(String)
+	{POST [/besyEntitiesProvider/import/csv/{viewName}]}: importCSV(HttpServletRequest,String,MultipartFile)
+	{POST [/besyEntitiesProvider/saveFormView]}: saveFormView(FormView,HttpServletRequest)
+	{GET [/besyEntitiesProvider/componentName]}: getComponentName()
+	{GET [/besyEntitiesProvider/viewData/{viewName}]}: getViewData(String,Integer,Integer,List,List,HttpServletRequest)
+	{GET [/besyEntitiesProvider/config]}: getConfig()
+	{POST [/besyEntitiesProvider/simpleViewForm/{sectionType}]}: getSimpleViewForm(String,String)
+	{POST [/besyEntitiesProvider/viewFormWithData/{viewFormName}]}: getViewFormWithData(String,String,HttpServletRequest)
+	{POST [/besyEntitiesProvider/data-modification-query]}: getModificationQueryResult(String,Boolean,HttpServletRequest)
+	{POST [/besyEntitiesProvider/getJpaQuery]}: getJpaQueryResult(String,Boolean,Integer,HttpServletRequest)
+	{POST [/besyEntitiesProvider/getJpaQueryWithParams]}: getJpaQueryResult(JPAQueryBody,Boolean,Integer,Optional,HttpServletRequest)
+	{POST [/besyEntitiesProvider/delete/viewData/{viewName}]}: deleteEntityViewValue(String,String,HttpServletRequest)
+	{POST [/besyEntitiesProvider/viewData/{viewName} || /besyEntitiesProvider/viewExcel/{viewName}], produces [application/vnd.ms-excel]}: getExcelFromTableModel(String,List,HttpServletRequest)
+	{POST [/besyEntitiesProvider/viewDataOrdered/{viewName}]}: getViewDataWithPromptOrdered(String,WrapperToOrderAndFilter,Integer,Integer,HttpServletRequest)
+	{POST [/besyEntitiesProvider/viewDataParameter/{viewName}]}: getViewDataWithParameters(String,Map,Integer,Integer,List,List,HttpServletRequest)
+	{POST [/besyEntitiesProvider/viewData/{viewName}]}: getViewDataWithPrompt(String,List,Integer,Integer,List,List,HttpServletRequest)
+	{GET [/besyEntitiesProvider/filterOperators]}: getFilterOperators()
+	{POST [/besyEntitiesProvider/validValues/{viewName}]}: getViewDataValidWithPrompt(String,List,HttpServletRequest)
+	{POST [/besyEntitiesProvider/jpa-query/excel], produces [application/vnd.ms-excel]}: getJpaQueryResultAsExcel(String,Boolean,Integer,Optional,HttpServletRequest)
+	{GET [/besyEntitiesProvider/validValues/{viewName}]}: getViewDataValid(String,HttpServletRequest,String,String)
+	{PUT [/besyEntitiesProvider/saveFormView]}: updateFormView(FormView,HttpServletRequest)
+	{POST [/besyEntitiesProvider/export/csv/{viewName}], produces [text/csv]}: exportCSV(String,List,HttpServletRequest)
+2025-10-24 09:20:03.792 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.b.b.a.r.ViewManagerRestController:
+	{GET [/viewManager/view/viewList]}: getViewList()
+	{DELETE [/viewManager/view/{viewName}/delete]}: deleteEntityView(String)
+	{POST [/viewManager/view/valid]}: validEntityView(String)
+	{GET [/viewManager/abm/abmList]}: getAbmList()
+	{GET [/viewManager/view/{viewName}/contentForm]}: getFormViewContent(String)
+	{GET [/viewManager/dictionary/content]}: getDictionaryContent()
+	{GET [/viewManager/form/{formName}/contentForm]}: getFormFormViewContent(String)
+	{GET [/viewManager/dictionary/file]}: getDictionaryFile()
+	{GET [/viewManager/abm/{abmName}/contentForm]}: getFormAbmContent(String)
+	{POST [/viewManager/view/{viewName}/fileForm]}: uploadViewFileForm(List,String)
+	{POST [/viewManager/abm/{abmName}/fileForm]}: uploadAbmFileForm(List,String)
+	{POST [/viewManager/form/{formName}/fileForm]}: uploadFormdefFileForm(List,String)
+	{GET [/viewManager/entity/controlTypes]}: getFilterControlTypeValidValues()
+	{DELETE [/viewManager/form/{formName}/delete]}: deleteFormdefFile(String)
+	{GET [/viewManager/entity/filterOperators]}: getFilterOperatorsValidValues()
+	{GET [/viewManager/entity/members]}: getEntityMembers(String)
+	{POST [/viewManager/abm/{abmName}/file]}: uploadAbmFile(MultipartFile,String)
+	{GET [/viewManager/entity/verify]}: verifyEntity(String)
+	{GET [/viewManager/cf]}: getCFs(String)
+	{GET [/viewManager/view/{viewName}/content]}: getViewContent(String)
+	{GET [/viewManager/form/formList]}: getFormList()
+	{POST [/viewManager/form/{formName}/file]}: uploadFormView(MultipartFile,String)
+	{POST [/viewManager/dictionary/file]}: dictionaryUpload(MultipartFile)
+	{GET [/viewManager/form/{formName}/file]}: getFormFile(String)
+	{DELETE [/viewManager/abm/{abmName}/delete]}: deleteAbmFile(String)
+	{GET [/viewManager/form/{formName}/content]}: getFormContent(String)
+	{GET [/viewManager/abm/{abmName}/content]}: getAbmContent(String)
+	{GET [/viewManager/abm/{abmName}/file]}: getAbmFile(String)
+	{GET [/viewManager/view/{viewName}/file]}: getViewFile(String)
+	{GET [/viewManager/entity/allEntities]}: findAllEntities()
+	{POST [/viewManager/view/{viewName}/file]}: uploadViewFile(MultipartFile,String)
+2025-10-24 09:20:03.798 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	c.b.b.a.r.BesyEntitiesRestControllerV2:
+	{POST [/besyEntitiesProvider/v2/import/csv/{viewName}]}: importCSV(HttpServletRequest,String,MultipartFile,Map)
+	{POST [/besyEntitiesProvider/v2/import/tableModel/{viewName}], consumes [application/json]}: saveTableModel(HttpServletRequest,String,ImportTableModelDto)
+2025-10-24 09:20:03.806 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	o.s.b.a.w.s.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2025-10-24 09:20:03.858 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	o.s.w.a.OpenApiWebMvcResource:
+	{GET [/v3/api-docs.yaml], produces [application/vnd.oai.openapi]}: openapiYaml(HttpServletRequest,String,Locale)
+	{GET [/v3/api-docs], produces [application/json]}: openapiJson(HttpServletRequest,String,Locale)
+2025-10-24 09:20:03.862 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	o.s.w.u.SwaggerWelcomeWebMvc:
+	{GET [/swagger-ui.html]}: redirectToUi(HttpServletRequest)
+2025-10-24 09:20:03.866 [main] TRACE o.s.w.s.m.m.a.RequestMappingHandlerMapping - 
+	o.s.w.u.SwaggerConfigResource:
+	{GET [/v3/api-docs/swagger-config], produces [application/json]}: openapiJson(HttpServletRequest)
+2025-10-24 09:20:03.872 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 71 mappings in 'requestMappingHandlerMapping'
+2025-10-24 09:20:03.890 [main] DEBUG o.s.w.s.h.BeanNameUrlHandlerMapping - Detected 0 mappings in 'beanNameHandlerMapping'
+2025-10-24 09:20:03.899 [main] TRACE o.s.w.s.f.s.RouterFunctionMapping - 0 RouterFunction(s) in 'routerFunctionMapping'
+2025-10-24 09:20:05.372 [main] TRACE o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/webjars/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2025-10-24 09:20:05.374 [main] TRACE o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2025-10-24 09:20:05.375 [main] TRACE o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/swagger-ui*/*swagger-initializer.js] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2025-10-24 09:20:05.375 [main] TRACE o.s.w.s.h.SimpleUrlHandlerMapping - Mapped [/swagger-ui*/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2025-10-24 09:20:05.376 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-10-24 09:20:05.417 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-24 09:20:07.493 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-10-24 09:20:07.508 [main] TRACE o.s.b.a.e.w.s.WebMvcEndpointHandlerMapping - Register "{GET [/actuator/health], produces [application/vnd.spring-boot.actuator.v3+json || application/vnd.spring-boot.actuator.v2+json || application/json]}" to java.lang.Object org.springframework.boot.actuate.endpoint.web.servlet.AbstractWebMvcEndpointHandlerMapping$OperationHandler.handle(javax.servlet.http.HttpServletRequest,java.util.Map<java.lang.String, java.lang.String>)
+2025-10-24 09:20:07.514 [main] TRACE o.s.b.a.e.w.s.WebMvcEndpointHandlerMapping - Register "{GET [/actuator/health/**], produces [application/vnd.spring-boot.actuator.v3+json || application/vnd.spring-boot.actuator.v2+json || application/json]}" to java.lang.Object org.springframework.boot.actuate.endpoint.web.servlet.AbstractWebMvcEndpointHandlerMapping$OperationHandler.handle(javax.servlet.http.HttpServletRequest,java.util.Map<java.lang.String, java.lang.String>)
+2025-10-24 09:20:07.516 [main] TRACE o.s.b.a.e.w.s.WebMvcEndpointHandlerMapping - Register "{GET [/actuator], produces [application/vnd.spring-boot.actuator.v3+json || application/vnd.spring-boot.actuator.v2+json || application/json]}" to public java.util.Map<java.lang.String, java.util.Map<java.lang.String, org.springframework.boot.actuate.endpoint.web.Link>> org.springframework.boot.actuate.endpoint.web.servlet.WebMvcEndpointHandlerMapping$WebMvcLinksHandler.links(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)
+2025-10-24 09:20:07.564 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-24 09:20:07.608 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-10-24 09:20:07.646 [main] INFO  c.b.t.TalentManagerApplication - Started TalentManagerApplication in 19.282 seconds (JVM running for 23.446)
+2025-10-24 09:20:08.900 [RMI TCP Connection(4)-192.168.0.125] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-24 09:20:08.900 [RMI TCP Connection(4)-192.168.0.125] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-24 09:20:08.901 [RMI TCP Connection(4)-192.168.0.125] TRACE o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.multipart.support.StandardServletMultipartResolver@7d537616
+2025-10-24 09:20:08.901 [RMI TCP Connection(4)-192.168.0.125] TRACE o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.i18n.AcceptHeaderLocaleResolver@2e362407
+2025-10-24 09:20:08.901 [RMI TCP Connection(4)-192.168.0.125] TRACE o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.theme.FixedThemeResolver@24e5389c
+2025-10-24 09:20:08.904 [RMI TCP Connection(4)-192.168.0.125] TRACE o.s.web.servlet.DispatcherServlet - Detected DefaultRequestToViewNameTranslator
+2025-10-24 09:20:08.904 [RMI TCP Connection(4)-192.168.0.125] TRACE o.s.web.servlet.DispatcherServlet - Detected SessionFlashMapManager
+2025-10-24 09:20:08.904 [RMI TCP Connection(4)-192.168.0.125] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-10-24 09:20:08.905 [RMI TCP Connection(4)-192.168.0.125] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms

@@ -1,0 +1,21 @@
+{
+  "entity": "",
+  "entityFields": [
+    ""
+  ],
+  "entityPKDefinition": [
+    ""
+  ],
+  "prompt": {
+    "field-name": {
+      "label": "",
+      "column": "",
+      "control": "",
+      "operator": "",
+      "entityPickerView": "",
+      "entityPickerDisplay": 
+    }
+  },
+  "showPK":true,
+  "orderByExpression": ""
+}

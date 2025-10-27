@@ -73,7 +73,6 @@
     </dependencies>
 
 
-
     <profiles>
         <profile>
             <id>sonar</id>
@@ -211,13 +210,11 @@
         </snapshotRepository>
     </distributionManagement>
 
-
-    <!--ESto queda a modo ejemplo, reemplazar por la conexion correspondiente a git y descomentar-->
-    <!--<scm>-->
-        <!--<connection>scm:git:https://git.besysoft.com/bsy/ej/proyecto.git</connection>-->
-        <!--<developerConnection>scm:git:https://git.besysoft.com/bsy/ej/proyecto.git</developerConnection>-->
-        <!--<url>https://git.besysoft.com/bsy/ej/proyecto.git</url>-->
-        <!--<tag>HEAD</tag>-->
-    <!--</scm>-->
+    <scm>
+        <connection>scm:git:https://git.besysoft.com/scm/tm/talent-manager.git</connection>
+        <developerConnection>scm:git:https://git.besysoft.com/scm/tm/talent-manager.git</developerConnection>
+        <url>https://git.besysoft.com/scm/tm/talent-manager.git</url>
+        <tag>HEAD</tag>
+    </scm>
 
 </project>

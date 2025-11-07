@@ -5,15 +5,17 @@ import org.springframework.boot.autoconfigure.domain.EntityScan;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Import;
 import com.besysoft.besyentities.apirest.BesyEntitiesApiRestApplication;
-import com.besysoft.besysuite.healthcheck.healthcheckcore.HealthCheckCoreApplication;
 
 
 
 
 @SpringBootApplication
 @EntityScan(basePackages = "com.besysoft.talentManager")
-@Import({BesyEntitiesApiRestApplication.class,HealthCheckCoreApplication.class})
-@ComponentScan( basePackages = {"com.besysoft.talentManager"})
+@Import({BesyEntitiesApiRestApplication.class})
+@ComponentScan(value = {
+        "com.besysoft.talentManager",
+        "besyscheduler"
+})
 public class TalentManagerApplication {
     public static void main(String[] args) {
         SpringApplication.run( TalentManagerApplication.class, args);

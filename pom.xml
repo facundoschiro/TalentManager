@@ -164,7 +164,7 @@
                                 <resource>
                                     <!-- Ajustar la ruta segun corresponda al proyecto -->
                                     <!-- Apunta a donde este la ruta del index.html generado junto con los js de angular -->
-                                    <directory>../TalentManager-ui/dist</directory>
+                                    <directory>../TalentManager-ui/dist/TalentManager-ui</directory>
                                 </resource>
                             </resources>
                         </configuration>

@@ -1,0 +1,58 @@
+{
+  "nameApp": "Talent Manager",
+  "about": {
+    "title": ""
+  },
+  "home": {
+    "cards": {
+      "jira": {
+        "desc": "Metodología para configuración de proyectos JIRA"
+      },
+      "reports-kpi": "Reportes y KPIs",
+      "parameters": {
+        "title": "Gestión de parámetros",
+        "desc": "Carga de información necesaria para generar tus reportes"
+      },
+      "cloud-apps": {
+        "desc": "Acceso rápido a todas las herramientas"
+      }
+    },
+    "title": "Prueba",
+    "description": "permite consultar y realizar el seguimiento de la presencialidad de los empleados de una empresa, integrándose con el sistema actual de detección de huellas y ofreciendo herramientas de parametrización y reporte..",
+    "about": "Acerca de Talent Manager"
+  },
+  "actions": {
+    "start": "Empezar"
+  },
+  "dashboard": {
+    "kpi": {
+      "title": "Reportes y KPIs",
+      "teams": {
+        "title": "Equipos activos"
+      },
+      "pmo-active": {
+        "title": "PMOs Activos",
+        "recent": "PMOs actualizados en los últimos 90 días",
+        "old": "PMOs sin actividad en más de 90 días"
+      },
+      "persons": {
+        "title": "Personas activas"
+      }
+    }
+  },
+  "reports-kpi": {
+    "persons": {
+      "title": "Personas activas",
+      "viewUser": "Ver usuario"
+    },
+    "teams": {
+    }
+  },
+  "utils": {
+    "kpi": {
+      "kpi-card": {
+        "loading": "Cargando dato"
+      }
+    }
+  }
+}

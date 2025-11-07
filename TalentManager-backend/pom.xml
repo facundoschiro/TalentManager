@@ -56,7 +56,7 @@
         <dependency>
             <groupId>com.besysoft</groupId>
             <artifactId>besyentities-apirest</artifactId>
-            <version>3.10.2</version>
+            <version>4.0.1</version>
             <exclusions>
                 <exclusion>
                     <groupId>io.springfox</groupId>

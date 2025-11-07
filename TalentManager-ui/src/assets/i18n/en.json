@@ -1,0 +1,58 @@
+{
+  "nameApp": "Talent Manager",
+  "about": {
+    "title": "Prueba",
+    "description": "-"
+  },
+  "home": {
+    "cards": {
+      "jira": {
+        "desc": "-"
+      },
+      "reports-kpi": "-",
+      "parameters": {
+        "title": "-",
+        "desc": "-"
+      },
+      "cloud-apps": {
+        "desc": "-"
+      }
+    },
+    "title": "Prueba",
+    "about": "About Talent Manager"
+  },
+  "actions": {
+    "start": "Start"
+  },
+  "dashboard": {
+    "kpi": {
+      "title": "Reports and KPIs",
+      "teams": {
+        "title": "Active Teams"
+      },
+      "pmo-active": {
+        "title": "Active PMOs",
+        "recent": "PMOs updated in the last 90 days",
+        "old": "PMOs with no activity for over 90 days"
+      },
+      "persons": {
+        "title": "Active People"
+      }
+    }
+  },
+  "reports-kpi": {
+    "persons": {
+      "title": "Active People",
+      "viewUser": "View User"
+    },
+    "teams": {
+    }
+  },
+  "utils": {
+    "kpi": {
+      "kpi-card": {
+        "loading": "Loading data"
+      }
+    }
+  }
+}

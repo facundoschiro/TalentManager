@@ -2,22 +2,24 @@ package com.besysoft.talentManager.entity;
 
 import lombok.*;
 import javax.persistence.*;
-import java.time.LocalDateTime;
+import java.io.Serializable;
+import java.util.Date;
 
 @Entity
 @Table(name = "EventAcces")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class EventAcces {
+public class EventAcces implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id") // opcional, pero claro
+    @Column(name = "id")
     private Long id;
 
+    @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "tiempo", nullable = false)
-    private LocalDateTime tiempo;
+    private Date tiempo;
 
     @Column(name = "id_usuario")
     private Long idUsuario;

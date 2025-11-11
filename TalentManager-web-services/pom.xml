@@ -49,6 +49,12 @@
         </dependency>
 
         <dependency>
+            <groupId>besysoft</groupId>
+            <artifactId>besycommonsjpa</artifactId>
+            <version>4.3.27</version>
+        </dependency>
+
+        <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-webmvc-core</artifactId>
             <version>1.6.14</version>
@@ -92,6 +98,10 @@
             <groupId>com.besysoft.besyscheduler</groupId>
             <artifactId>besyscheduler-core</artifactId>
             <version>2.2.3</version>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
         </dependency>
 
 

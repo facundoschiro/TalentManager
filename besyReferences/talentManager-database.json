@@ -4,10 +4,10 @@
   "subType": "POSTGRESQL",
   "properties": {
     "protocol": "http",
-    "host": "localhost",
-    "port": "5432",
-    "dataBaseName": "postgres",
-    "username": "postgres",
-    "password": "BesySoft2025"
+    "host": "192.168.1.48",
+    "port": "9528",
+    "dataBaseName": "talentmanagerdb",
+    "username": "talentmanageruser",
+    "password": "TalentMNGR_759"
   }
 }
